@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freca Shoes - Kampala</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    .hero-bg {
+      background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('x8.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed; /* Parallax effect */
+      height: 100vh;
+    }
+    .shoe-card {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .shoe-card:hover {
+      transform: translateY(-12px) scale(1.03);
+      box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+    }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 50;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+    .gallery-container {
+      overflow: hidden;
+      position: relative;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <h1 class="text-3xl font-bold tracking-tight text-amber-600">Freca Shoes</h1>
+      <div class="hidden md:flex gap-8 text-gray-700 font-medium">
+        <a href="#products" class="hover:text-amber-600 transition">Collection</a>
+        <a href="#gallery" class="hover:text-amber-600 transition">Gallery</a>
+        <a href="#whyus" class="hover:text-amber-600 transition">Why Us</a>
+        <a href="#testimonials" class="hover:text-amber-600 transition">Reviews</a>
+      </div>
+      <a href="https://wa.me/256758991506" target="_blank" 
+         class="bg-green-500 hover:bg-green-600 text-white px-7 py-3 rounded-full flex items-center gap-2 font-semibold">
+        <i class="fab fa-whatsapp"></i> Order Now
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero with Parallax -->
+  <section class="hero-bg flex items-center text-white relative">
+    <div class="max-w-5xl mx-auto px-6 text-center z-10">
+      <h2 class="text-6xl md:text-7xl font-bold mb-6 leading-tight">Walk in Excellence</h2>
+      <p class="text-2xl md:text-3xl mb-10 max-w-2xl mx-auto">Premium footwear that blends style, comfort &amp; durability</p>
+      <a href="https://wa.me/256758991506?text=Hi%20Freca%20Shoes%2C%20I%27m%20ready%20to%20shop" 
+         target="_blank"
+         class="inline-block bg-amber-500 hover:bg-amber-600 text-white text-2xl font-semibold px-14 py-6 rounded-full transition transform hover:scale-105">
+        Shop the Collection
+      </a>
+      <div class="mt-12 flex justify-center gap-8 text-sm tracking-widest">
+        <div>📍 Kampala</div>
+        <div>🚚 Same Day Delivery</div>
+        <div>🔄 7 Days Return</div>
+      </div>
+    </div>
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+      <i class="fas fa-chevron-down text-4xl"></i>
+    </div>
+  </section>
+
+  <!-- Automatic Gallery -->
+  <section id="gallery" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-4">Shoe Gallery</h2>
+      <p class="text-center text-gray-600 mb-12">Swipe or watch our latest styles</p>
+      
+      <div class="gallery-container rounded-3xl overflow-hidden shadow-2xl">
+        <div id="gallerySlider" class="flex transition-transform duration-700 ease-in-out">
+          <img src="x7.jpg" class="w-full h-[520px] object-cover flex-shrink-0" alt="Shoes">
+          <img src="x10.jpg" class="w-full h-[520px] object-cover flex-shrink-0" alt="Shoes">
+          <img src="x5.jpg" class="w-full h-[520px] object-cover flex-shrink-0" alt="Shoes">
+          <img src="x4.jpg" class="w-full h-[520px] object-cover flex-shrink-0" alt="Shoes">  
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-20 bg-gray-100">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-4">Premium Collection</h2>
+      <p class="text-center text-gray-600 mb-16">Handpicked for the Ugandan gentleman &amp; lady</p>
+      
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+
+        <div class="shoe-card bg-white rounded-3xl overflow-hidden">
+          <img src="x4.jpg" class="w-full h-72 object-cover">
+          <div class="p-7">
+            <h3 class="font-semibold text-2xl">Urban Flex Sneakers</h3>
+            <p class="text-amber-600 font-bold text-3xl mt-2">Ugx 95,000</p>
+            <button onclick="orderNow('Urban Flex Sneakers - Ugx 95,000')" 
+                    class="mt-6 w-full bg-green-500 hover:bg-green-600 text-white py-4 rounded-2xl font-medium">
+              Order via WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <div class="shoe-card bg-white rounded-3xl overflow-hidden">
+          <img src="x10.jpg" class="w-full h-72 object-cover">
+          <div class="p-7">
+            <h3 class="font-semibold text-2xl">Italian Leather Formal</h3>
+            <p class="text-amber-600 font-bold text-3xl mt-2">Ugx 125,000</p>
+            <button onclick="orderNow('Italian Leather Formal - Ugx 125,000')" 
+                    class="mt-6 w-full bg-green-500 hover:bg-green-600 text-white py-4 rounded-2xl font-medium">
+              Order via WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <div class="shoe-card bg-white rounded-3xl overflow-hidden">
+          <img src="x11.jpg" class="w-full h-72 object-cover">
+          <div class="p-7">
+            <h3 class="font-semibold text-2xl">Performance Runners</h3>
+            <p class="text-amber-600 font-bold text-3xl mt-2">Ugx 85,000</p>
+            <button onclick="orderNow('Performance Runners - Ugx 85,000')" 
+                    class="mt-6 w-full bg-green-500 hover:bg-green-600 text-white py-4 rounded-2xl font-medium">
+              Order via WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <div class="shoe-card bg-white rounded-3xl overflow-hidden">
+          <img src="x1.jpg" class="w-full h-72 object-cover">
+          <div class="p-7">
+            <h3 class="font-semibold text-2xl">Elegant Ladies Heels</h3>
+            <p class="text-amber-600 font-bold text-3xl mt-2">Ugx 68,000</p>
+            <button onclick="orderNow('Elegant Ladies Heels - Ugx 68,000')" 
+                    class="mt-6 w-full bg-green-500 hover:bg-green-600 text-white py-4 rounded-2xl font-medium">
+              Order via WhatsApp
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="whyus" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16">Why Ugandans Choose Freca</h2>
+      
+      <div class="grid md:grid-cols-4 gap-8 text-center">
+        <div>
+          <div class="text-6xl mb-6">🛡️</div>
+          <h3 class="font-semibold text-xl mb-3">Premium Quality</h3>
+          <p class="text-gray-600">Carefully sourced materials built to last</p>
+        </div>
+        <div>
+          <div class="text-6xl mb-6">🚀</div>
+          <h3 class="font-semibold text-xl mb-3">Lightning Delivery</h3>
+          <p class="text-gray-600">Same day in Kampala, 2-3 days countrywide</p>
+        </div>
+        <div>
+          <div class="text-6xl mb-6">💎</div>
+          <h3 class="font-semibold text-xl mb-3">Authentic Styles</h3>
+          <p class="text-gray-600">Latest trends at honest prices</p>
+        </div>
+        <div>
+          <div class="text-6xl mb-6">🤝</div>
+          <h3 class="font-semibold text-xl mb-3">After Sales Support</h3>
+          <p class="text-gray-600">7 days return &amp; size exchange</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-20 bg-gray-100">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">What Our Customers Say</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-3xl shadow">
+          <p class="italic">"Best shoes I’ve bought in Kampala. Very comfortable and still look new after 3 months."</p>
+          <p class="mt-8 font-semibold">— Raymond Ssemanda, Kisaasi</p>
+        </div>
+        <div class="bg-white p-8 rounded-3xl shadow">
+          <p class="italic">"My wife loved the heels. Great quality and fast delivery. Will definitely buy again."</p>
+          <p class="mt-8 font-semibold">— Paul &amp; Sarah, Ntinda</p>
+        </div>
+        <div class="bg-white p-8 rounded-3xl shadow">
+          <p class="italic">"The sneakers are fire! Original look and very comfortable for daily use."</p>
+          <p class="mt-8 font-semibold">— Derrick Okello, Makerere</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="bg-gradient-to-r from-amber-600 to-orange-600 py-24 text-white">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h2 class="text-5xl font-bold mb-6">Ready to Step Into Something Better?</h2>
+      <p class="text-2xl mb-10">Talk to us directly on WhatsApp for personalized recommendations</p>
+      <a href="https://wa.me/256758991506?text=Hi%20Freca%20Shoes%2C%20I%20want%20premium%20shoes" 
+         target="_blank"
+         class="inline-flex items-center gap-4 bg-white text-amber-700 px-12 py-6 rounded-full text-2xl font-bold hover:bg-amber-50 transition">
+        <i class="fab fa-whatsapp text-4xl"></i>
+        Chat on WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/256758991506" target="_blank" 
+     class="whatsapp-float bg-green-500 hover:bg-green-600 w-16 h-16 rounded-full flex items-center justify-center text-4xl shadow-2xl text-white">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-16">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h3 class="text-white text-4xl font-bold mb-4">Freca Shoes</h3>
+      <p class="text-lg mb-8">Premium Footwear • Kampala, Uganda</p>
+      <a href="https://wa.me/256758991506" class="text-green-400 text-2xl hover:text-green-500 flex items-center justify-center gap-3">
+        <i class="fab fa-whatsapp"></i> 0758 991 506
+      </a>
+      <p class="mt-12 text-sm">© 2026 Freca Shoes. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Simple Automatic Gallery Slider
+    let currentSlide = 0;
+    const slider = document.getElementById('gallerySlider');
+    const totalSlides = 4;
+
+    function slideGallery() {
+      currentSlide = (currentSlide + 1) % totalSlides;
+      slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+    }
+
+    setInterval(slideGallery, 4000); // Auto slide every 4 seconds
+
+    // Order function
+    function orderNow(item) {
+      const message = `Hi Freca Shoes! I'm interested in: ${item}`;
+      window.open(`https://wa.me/256758991506?text=${encodeURIComponent(message)}`, '_blank');
+    }
+  </script>
+</body>
+</html>
